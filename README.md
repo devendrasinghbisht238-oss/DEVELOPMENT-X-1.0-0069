@@ -259,6 +259,9 @@ Enter local IP (e.g., 192.168.4.1) -> Click CONNECT
 > 📺 **Click the image above to watch the complete live demonstration and presentation of DEVELOPMENTX 1.0 on YouTube.**  
 > 🔗 **Direct Link:** [Watch Project Video on YouTube] (https://youtu.be/aS2C_WJTfjc?si=2ZsxWEmDfhwiuelr) 
 ---
+Devices which are mainly used in that system are Rasberry pi 3 Modal 
+{Broadcom HDMI FCC ID 2ABCB-RP132 }
+2)Arduino UNO (#)Mq sensor(3) some fire sensor 
 
 
 
